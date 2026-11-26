@@ -10,7 +10,7 @@ This repository have:
 - [x] Rockchip librga 1.10.6;
 - [x] Rockchip MPP (latest, 1.3.11 or 1.5.10);
 - [x] MPV 0.41;
-- [x] Celluloid 0.27 (ubuntu noble) / 0.30 (debian trixie);
+- [x] Celluloid 0.27 (ubuntu noble) / 0.29 (debian trixie);
 - [x] OBS-studio 32.2.2 (by [MecoMedia](https://github.com/MecoMediaOrg/obs-rockchip));
 - [x] Moonlight 6.2.0;
 - [x] V4L-utils (1.30, forked by [me](https://github.com/Dima7TW/v4l-utils-rkmpp)).
