@@ -13,7 +13,7 @@ This repository have:
 - [x] Celluloid 0.27 (ubuntu noble) / 0.29 (debian trixie);
 - [x] OBS-studio 32.2.2 (by [MecoMedia](https://github.com/MecoMediaOrg/obs-rockchip));
 - [x] Moonlight 6.2.0;
-- [x] V4L-utils (1.30, forked by [me](https://github.com/Dima7TW/v4l-utils-rkmpp)).
+- [x] v4l-utils (1.30, forked by [me](https://github.com/Dima7TW/v4l-utils-rkmpp)).
 
 Plans moved to [wiki](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/Future-Plans).
 
@@ -25,7 +25,7 @@ Information about how to install or remove repository moved to [wiki](https://gi
 > If you set up the repository between November 13 and November 18, please reconfigure it by following the repository installation instructions in the [wiki](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/How-to-install-this-repository%3F).
 
 ## Problems
-- [ ] At the moment, in Ubuntu Noble, ffmpeg not supported API Vulkan.
+- [x] At the moment, in Ubuntu Noble, ffmpeg not supported API Vulkan (FP1, release - 2-8 December).
 - [ ] Lower version of celluloid package in Ubuntu Noble.
 ## How to support
 1. Use repository and create issues, if there are problems or proposition;
