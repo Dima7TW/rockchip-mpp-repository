@@ -1,5 +1,5 @@
 # Rockchip-MPP-Repository
-Repository deb packages with RKMPP support (**Release**, in development).
+Repository deb packages with RKMPP support (**Release, Feature Pack 1**).
 
 > [!NOTE]
 > It`s not official repository by Rockchip.
@@ -15,6 +15,13 @@ This repository have:
 - [x] Moonlight 6.2.0;
 - [x] v4l-utils (1.30, forked by [me](https://github.com/Dima7TW/v4l-utils-rkmpp)).
 
+### Changes in FP1:
+- [x] add support vulkan api for ffmpeg (ubuntu noble 24.04 LTS);
+- [x] add support libplacebo in ffmpeg for trixie and noble;
+- [x] va-api for firefox and chromium;
+- [x] vlc 3.0.24;
+- [x] add rkmpp to encoder list in OBS-Studio.
+
 Plans moved to [wiki](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/Future-Plans).
 
 At the moment, repository work on Ubuntu Noble 24.04 LTS and Debian 13 Trixie. Tested on Orange Pi 3B (RK3566) and Orange Pi 5 Plus (RK3588).
@@ -25,8 +32,10 @@ Information about how to install or remove repository moved to [wiki](https://gi
 > If you set up the repository between November 13 and November 18, please reconfigure it by following the repository installation instructions in the [wiki](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/How-to-install-this-repository%3F).
 
 ## Problems
-- [x] At the moment, in Ubuntu Noble, ffmpeg not supported API Vulkan (FP1, release - 2-8 December).
-- [ ] Lower version of celluloid package in Ubuntu Noble.
+- [x] At the moment, in Ubuntu Noble, ffmpeg not supported API Vulkan (FP1, released - 9 December, fixed).
+- [ ] Lower version of celluloid package in Ubuntu Noble (need libgtk 4.16);
+- [ ] bugs with v4l2 plugins (incorrect file location), fixed in FP1.5;
+- [ ] bugs with dev packages (missing location in pgkconfig), fixed in FP1.5.
 ## How to support
 1. Use repository and create issues, if there are problems or proposition;
 2. Add star to this repository;
