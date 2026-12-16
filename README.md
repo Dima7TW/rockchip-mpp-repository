@@ -8,7 +8,7 @@ Repository deb packages with RKMPP support (**Release, Feature Pack 1**).
 This repository have:
 - [x] Ffmpeg 8.1.3 (by [nyanmisaka](https://github.com/nyanmisaka/ffmpeg-rockchip));
 - [x] Rockchip librga 1.10.6;
-- [x] Rockchip MPP (1.5.10);
+- [x] Rockchip MPP (1.5.0);
 - [x] MPV 0.41;
 - [x] Celluloid 0.27 (ubuntu noble) / 0.29 (debian trixie);
 - [x] OBS-studio 32.2.2 (by [MecoMedia](https://github.com/MecoMediaOrg/obs-rockchip));
