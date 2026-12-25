@@ -22,6 +22,12 @@ This repository have:
 - [x] vlc 3.0.24;
 - [x] add rkmpp to encoder list in OBS-Studio.
 
+### Changes in FP1.5:
+- [x] fixed bugs with v4l2 plugins (incorrect file location);
+- [x] fixed few bugs with dev packages;
+- [x] fixed the icon behavior for celluloid (at the moment - only ubuntu noble);
+- [x] the size of packages for Ubuntu Noble has been reduced by approximately half.
+
 Plans moved to [wiki](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/Future-Plans).
 
 At the moment, repository work on Ubuntu Noble 24.04 LTS and Debian 13 Trixie. Tested on Orange Pi 3B (RK3566) and Orange Pi 5 Plus (RK3588).
