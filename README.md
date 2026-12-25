@@ -40,9 +40,9 @@ Information about how to install or remove repository moved to [wiki](https://gi
 ## Problems
 - [x] At the moment, in Ubuntu Noble, ffmpeg not supported API Vulkan (FP1, released - 9 December, fixed).
 - [ ] Lower version of celluloid package in Ubuntu Noble (need libgtk 4.16);
-- [ ] bugs with v4l2 plugins (incorrect file location), fixed in FP1.5;
-- [ ] bugs with dev packages (missing location in pkgconfig), fixed in FP1.5;
-- [ ] celluloid doesn't start from the icon, fixed in FP1.5 .
+- [x] bugs with v4l2 plugins (incorrect file location), fixed in FP1.5;
+- [x] bugs with dev packages (missing location in pkgconfig), fixed in FP1.5;
+- [x] celluloid doesn't start from the icon, fixed in FP1.5 (at the moment, fixed only Ubuntu Noble).
 ## How to support
 1. Use repository and create issues, if there are problems or proposition;
 2. Add star to this repository;
