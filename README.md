@@ -1,5 +1,5 @@
 # Rockchip-MPP-Repository
-Repository deb packages with RKMPP support (**Release, Feature Pack 1**).
+Repository deb packages with RKMPP support (**Release, Feature Pack 1.5**).
 
 > [!NOTE]
 > It`s not official repository by Rockchip.
@@ -28,14 +28,11 @@ This repository have:
 - [x] fixed the icon behavior for celluloid (at the moment - only ubuntu noble);
 - [x] the size of packages for Ubuntu Noble has been reduced by approximately half.
 
-Plans moved to [wiki](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/Future-Plans).
-
 At the moment, repository work on Ubuntu Noble 24.04 LTS and Debian 13 Trixie. Tested on Orange Pi 3B (RK3566) and Orange Pi 5 Plus (RK3588).
 
-Information about how to install or remove repository moved to [wiki](https://github.com/Dima7TW/rockchip-mpp-repository/wiki).
-
-> [!WARNING]
-> If you set up the repository between November 13 and November 18, please reconfigure it by following the repository installation instructions in the [wiki](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/How-to-install-this-repository%3F).
+## Links
+* [How to install or remove repository](https://github.com/Dima7TW/rockchip-mpp-repository/wiki);
+* [Plans](https://github.com/Dima7TW/rockchip-mpp-repository/wiki/Future-Plans).
 
 ## Problems
 - [x] At the moment, in Ubuntu Noble, ffmpeg not supported API Vulkan (FP1, released - 9 December, fixed).
